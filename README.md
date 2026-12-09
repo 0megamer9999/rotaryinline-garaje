@@ -37,7 +37,7 @@ contenido ni respondemos de él.
 
 ## Condiciones de uso
 
-Última actualización: 6 de diciembre de 2026.
+Última actualización: 9 de diciembre de 2026.
 
 ### 1. Qué es
 
@@ -69,7 +69,7 @@ reconoce a los consumidores y que no se pueden excluir.
 
 Lo que guardas (vehículos, registros, facturas, fotos) se queda en tu ordenador. Eres tú quien decide hacer copias: el
 programa te ayuda en Ajustes, pero si el disco falla sin copia, los datos se pierden. Si activas «Ayuda a mejorar el catálogo», el programa
-nos manda una vez al mes datos técnicos de tus vehículos sin nada que te identifique; se quita en Ajustes. Más detalle en la política de privacidad.
+nos manda datos técnicos de tus vehículos sin nada que te identifique, cada dos viernes por defecto. Puedes desactivarlo en Ajustes. Más detalle en la política de privacidad.
 
 ### 6. Marcas
 
@@ -120,15 +120,14 @@ Se rigen por la ley española.
 
 ## Política de privacidad
 
-Última actualización: 6 de diciembre de 2026.
+Última actualización: 9 de diciembre de 2026.
 
 **Responsable:** José Francisco Santos Tejero, NIF 51015605H. Contacto: contacto@rotaryline.es.
 
 ### En el programa no recogemos nada sin que lo decidas
 
 - **Tu garaje se queda en tu ordenador.** No hay cuentas ni registro, ni se envían datos de uso sin tu permiso. Rotary&Line no
-  recibe tus vehículos, registros ni adjuntos, salvo lo que tú decidas mandarnos en un informe (abajo, «Si nos mandas un informe o nos
-  escribes») o con «Ayuda a mejorar el catálogo» (abajo, solo si dices que sí).
+  recibe tus vehículos, registros ni adjuntos, salvo lo que tú decidas mandarnos en un informe, en un comentario o con «Ayuda a mejorar el catálogo».
 - **Informes.** Solo cuando pulsas «Enviar» en un informe, el programa se conecta con nuestro buzón (un servicio de Cloudflare).
   Como en cualquier web, Cloudflare ve tu dirección IP; el buzón no la guarda.
 - **Actualizaciones.** Al buscar actualizaciones, el programa descarga un archivo de GitHub (GitHub, Inc.). Como en cualquier
@@ -159,10 +158,23 @@ conexión, puedes mandarlos por correo, como cualquier mensaje.
 - **Dónde:** el buzón es un servicio de Cloudflare, que actúa como proveedor del servicio; de ahí lo pasamos a nuestro ordenador y
   se borra del buzón. Los correos, en el Gmail del proyecto (Google actúa como proveedor del servicio). No se cede ni se vende a nadie.
 
+### Comentarios en «Dinos qué te parece»
+
+Al pulsar «Enviar», recibimos el texto y las etiquetas que elijas. Si dejas marcada la casilla de datos técnicos, recibimos también la versión de Garaje,
+el sistema, su versión y el modelo del aparato, cuando están disponibles. El correo es opcional y solo lo usamos para contestarte.
+
+Si marcas «Fallo», el diagnóstico opcional incluye las versiones de la app y del catálogo, el tipo de aparato, el estado y la fecha de la última sincronización correcta en el móvil, la ficha técnica de cada vehículo y si carga, los recuentos del garaje y un resumen de los errores recientes sin datos personales.
+
+El comentario sale del aparato donde lo escribes, aunque el móvil esté emparejado. Si no hay red, queda guardado en ese aparato hasta que se pueda enviar.
+Usamos el buzón de Cloudflare para recibirlo. Cloudflare ve tu dirección IP al entregar el mensaje y el buzón no la guarda.
+
+Borramos el comentario a los 12 meses. Borramos el correo cuando contestamos o a los 6 meses, lo que suceda antes.
+Puedes pedir el borrado en contacto@rotaryline.es, indicando la fecha aproximada y las primeras palabras del comentario.
+
 ### Ayuda a mejorar el catálogo (solo si dices que sí)
 
-Si lo activas (al empezar, en el aviso del programa o en Ajustes → Privacidad), el programa y la app nos mandan **una vez al mes**, sin
-que tengas que hacer nada, los datos técnicos nuevos de tus vehículos desde el envío anterior:
+Si lo activas (al empezar, en el aviso del programa o en Ajustes → Privacidad), el programa y la app nos mandan los datos técnicos nuevos de tus vehículos.
+Se comprueba al arrancar a partir de cada dos viernes por defecto. Puedes elegir cada viernes en Ajustes.
 - el modelo y el motor;
 - el año aproximado, de cinco en cinco, y los kilómetros por tramos de 50.000;
 - las referencias de piezas que has anotado, también las de tus trabajos;
@@ -170,21 +182,21 @@ que tengas que hacer nada, los datos técnicos nuevos de tus vehículos desde el
 - los intervalos que has cambiado y tus tareas propias;
 - los vehículos que has creado porque no estaban en el catálogo, solo con marca, modelo, motor y años aproximados.
 
-Si no lo activas, el programa te avisa como mucho una vez al mes de que tienes datos para ayudar; si pulsas, ves exactamente qué se enviaría y solo
-sale si pulsas «Enviar». Puedes elegir «No volver a preguntar».
+Si no lo activas, el programa te avisa en Hoy con esa frecuencia cuando hay datos para ayudar. Puedes ver exactamente qué se enviaría y elegir si lo envías.
+Puedes elegir «No volver a preguntar». Al dar de alta un vehículo personalizado se ofrece el envío de ese vehículo.
 
 Los textos cortos que escribes en esos datos (el nombre de una tarea tuya, un valor) se revisan antes de salir y no se envían si parecen llevar una
 matrícula, un bastidor, un teléfono, un correo o una fecha; los que pasan ese filtro **sí pueden salir**, así que no escribas en ellos nada que
 no quieras que salga. **Nunca** se envían la matrícula, el bastidor, el nombre de tu perfil, las notas, los precios, las facturas, las fotos, las
 fechas ni el título de tus trabajos y reparaciones.
 
-- **Sin nada que te identifique:** no lleva ningún número de la instalación ni del vehículo. Como en cualquier conexión a internet, el
-  servicio que lo recibe (Cloudflare, nuestro proveedor) ve tu dirección IP para entregarlo, pero no la guardamos. Tampoco guardamos los
-  envíos: solo cuántos envíos traían cada dato, sin ninguna fecha (ni día, ni semana, ni mes; solo el año en el recuento de «qué vehículos hay»).
-  Por eso, una vez recibidos, no podemos saber de quién son ni juntar los de un mismo usuario.
+- **Sin datos que te identifiquen:** para un alta personalizada se envía una huella calculada a partir del identificador aleatorio del vehículo.
+  Sirve para contar ese alta una sola vez si llega desde el PC y el móvil. El alta lleva también códigos de marca, modelo, generación y motor para
+  avisarte cuando esté en el catálogo. Los demás datos se cuentan por envío. Cloudflare, nuestro proveedor,
+  ve tu dirección IP al recibir el envío, pero no la guardamos. Conservamos los recuentos sin fecha, salvo el año para el recuento de qué vehículos hay.
 - **Tu «sí» es tuyo:** vale para tu perfil en este ordenador, y la app del móvil lo decide aparte. Cada perfil del ordenador contesta por sí
-  mismo, los perfiles de invitado no envían nada, y un «sí» dado en un sitio nunca vale en otro. Con un móvil emparejado, lo del móvil llega al
-  ordenador y lo envía el ordenador, solo si tu perfil dijo que sí.
+  mismo, los perfiles de invitado no envían nada, y un «sí» dado en un sitio nunca vale en otro. Un móvil emparejado puede enviar las altas
+  personalizadas que creaste en él. Con la sincronización local, ambos aparatos comparten las huellas de las altas ya enviadas.
 - **Para qué:** corregir y completar el catálogo. Lo que revisamos y aprobamos llega a todos con las actualizaciones del catálogo. Nunca
   publicamos un dato con menos de tres envíos, y antes de publicar nada lo comprobamos en las fuentes del fabricante: contamos envíos, no personas.
 - **Base legal:** tu consentimiento, que das al pulsar «Sí, quiero ayudar» o «Enviar». Sin él no se envía nada, y el programa funciona igual.
