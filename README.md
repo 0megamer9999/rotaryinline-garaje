@@ -150,8 +150,7 @@ conexión, puedes mandarlos por correo, como cualquier mensaje.
   dirección de correo y lo que escribas o adjuntes. Los informes llevan la versión del programa, la de
   Windows, el idioma y si tienes un móvil emparejado y qué versión de la app lleva. Según el envío, también los últimos errores
   que anotó el programa (sin rutas de archivos), los vehículos que pides o has creado tú con sus datos y los intervalos que cambiaste,
-  las confirmaciones de datos («Coincide con mi coche») y las referencias montadas de tus coches (marca, modelo, motor, pieza y
-  referencia). Nunca llevan matrícula, bastidor, nombre, notas, precios ni rutas de archivos.
+  los procedimientos que elijas (con sus pasos y notas) y otros datos de tus coches que solo admite el informe. Los datos que admite el envío directo se revisan en «Mis aportaciones». El programa no añade matrícula, bastidor, nombre, notas del historial, precios ni rutas de archivos.
 - **Para qué:** contestarte, corregir el programa y mejorar el catálogo.
 - **Base legal:** tu consentimiento al enviarlo y nuestro interés en atender lo que pides.
 - **Cuánto tiempo:** lo necesario para atenderlo y, como mucho, dos años. Lo que se publique en el catálogo va sin tu nombre.
@@ -160,10 +159,10 @@ conexión, puedes mandarlos por correo, como cualquier mensaje.
 
 ### Comentarios en «Dinos qué te parece»
 
-Al pulsar «Enviar», recibimos el texto y las etiquetas que elijas. Si dejas marcada la casilla de datos técnicos, recibimos también la versión de Garaje,
+Al pulsar «Enviar», recibimos el texto, las etiquetas que elijas, si lo mandaste desde el PC o el móvil y un número al azar para evitar duplicados. El buzón guarda la fecha de recepción. Si dejas marcada la casilla de datos técnicos, recibimos también la versión de Garaje,
 el sistema, su versión y el modelo del aparato, cuando están disponibles. El correo es opcional y solo lo usamos para contestarte.
 
-Si marcas «Fallo», el diagnóstico opcional incluye las versiones de la app y del catálogo, el tipo de aparato, el estado y la fecha de la última sincronización correcta en el móvil, la ficha técnica de cada vehículo y si carga, los recuentos del garaje y un resumen de los errores recientes sin datos personales.
+Si marcas «Fallo», el diagnóstico opcional incluye las versiones de la app y del catálogo, el tipo de aparato, el estado y la fecha de la última sincronización correcta en el móvil, las fichas técnicas y si cargan, los recuentos del garaje y un resumen de los errores recientes sin datos personales. Omitimos los campos técnicos de los vehículos que parecen contener datos personales, como un teléfono o una matrícula. Puedes ver el diagnóstico antes de enviarlo. Si ocupa demasiado, se recorta.
 
 El comentario sale del aparato donde lo escribes, aunque el móvil esté emparejado. Si no hay red, queda guardado en ese aparato hasta que se pueda enviar.
 Usamos el buzón de Cloudflare para recibirlo. Cloudflare ve tu dirección IP al entregar el mensaje y el buzón no la guarda.
@@ -194,15 +193,16 @@ fechas ni el título de tus trabajos y reparaciones.
   Sirve para contar ese alta una sola vez si llega desde el PC y el móvil. El alta lleva también códigos de marca, modelo, generación y motor para
   avisarte cuando esté en el catálogo. Los demás datos se cuentan por envío. Cloudflare, nuestro proveedor,
   ve tu dirección IP al recibir el envío, pero no la guardamos. Conservamos los recuentos sin fecha, salvo el año para el recuento de qué vehículos hay.
+  Para limitar envíos repetidos, el buzón guarda temporalmente la clave del dato, el día y cuántas veces llegó. También guarda el cupo usado ese día. El trabajo diario borra los días anteriores.
 - **Tu «sí» es tuyo:** vale para tu perfil en este ordenador, y la app del móvil lo decide aparte. Cada perfil del ordenador contesta por sí
   mismo, los perfiles de invitado no envían nada, y un «sí» dado en un sitio nunca vale en otro. Un móvil emparejado puede enviar las altas
   personalizadas que creaste en él. Con la sincronización local, ambos aparatos comparten las huellas de las altas ya enviadas.
 - **Para qué:** corregir y completar el catálogo. Lo que revisamos y aprobamos llega a todos con las actualizaciones del catálogo. Nunca
   publicamos un dato con menos de tres envíos, y antes de publicar nada lo comprobamos en las fuentes del fabricante: contamos envíos, no personas.
 - **Base legal:** tu consentimiento, que das al pulsar «Sí, quiero ayudar» o «Enviar». Sin él no se envía nada, y el programa funciona igual.
-  Puedes retirarlo cuando quieras con el interruptor de Ajustes → Privacidad; desde ese momento no se envía nada más.
-- **Ver lo enviado:** en Ajustes → Privacidad, «Ver lo último enviado» te enseña exactamente el último envío y «Ver lo que se enviará», el
-  siguiente.
+  Puedes apagar el envío automático en Ajustes → Privacidad. Los envíos manuales se hacen cuando pulsas «Enviar».
+- **Ver lo enviado:** en Ajustes → Privacidad puedes ver los datos del último envío. Si fue muy grande, se guardan las últimas partes.
+  También puedes ver qué se enviará la próxima vez.
 - **Cuánto tiempo:** los recuentos se bajan del buzón en uno o dos días y los guardamos como mucho dos años. Lo que entra en el catálogo, sin
   relación con nadie.
 - **Tus derechos:** como no sabemos qué datos son tuyos, no podemos darte acceso a ellos ni borrarlos (art. 11 del RGPD). Para que dejen de
